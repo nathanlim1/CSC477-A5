@@ -1,0 +1,161 @@
+{
+  "source": "CAL FIRE FRAP California Fire Perimeters (1950+)",
+  "filter": "STATE='CA' AND YEAR_>=1950 AND GIS_ACRES>=1000",
+  "count": 3021,
+  "minYear": 1950,
+  "maxYear": 2025,
+  "byDecade": {
+    "1950": {
+      "count": 453,
+      "acres": 2422054.3350000004
+    },
+    "1960": {
+      "count": 277,
+      "acres": 1806661.5909999995
+    },
+    "1970": {
+      "count": 325,
+      "acres": 2296384.542
+    },
+    "1980": {
+      "count": 418,
+      "acres": 2680390.0559999994
+    },
+    "1990": {
+      "count": 408,
+      "acres": 3019407.1939999983
+    },
+    "2000": {
+      "count": 488,
+      "acres": 5658824.814999993
+    },
+    "2010": {
+      "count": 403,
+      "acres": 6482405.432
+    },
+    "2020": {
+      "count": 249,
+      "acres": 8618029.675
+    }
+  },
+  "byRegion": {
+    "southern-california": {
+      "name": "Southern California",
+      "count": 886,
+      "acres": 7384198.350000005
+    },
+    "central-california": {
+      "name": "Central California",
+      "count": 539,
+      "acres": 5874675.459000002
+    },
+    "northern-california": {
+      "name": "Northern California",
+      "count": 675,
+      "acres": 9139278.962000003
+    },
+    "sierra-nevada": {
+      "name": "Sierra Nevada",
+      "count": 921,
+      "acres": 10586004.868999999
+    }
+  },
+  "largestFires": [
+    {
+      "id": "{EE343B88-0ADB-4C25-B744-6B4CE9DCC6DA}",
+      "name": "AUGUST COMPLEX",
+      "year": 2020,
+      "acres": 1032700,
+      "county": "Mendocino",
+      "regionId": "northern-california"
+    },
+    {
+      "id": "{E9DB628D-DFB7-4C85-BCD6-1254574D946B}",
+      "name": "DIXIE",
+      "year": 2021,
+      "acres": 963405.4,
+      "county": "Plumas",
+      "regionId": "sierra-nevada"
+    },
+    {
+      "id": "{22CAD814-48B1-4460-A368-F50F493F3740}",
+      "name": "PARK",
+      "year": 2024,
+      "acres": 429602.8,
+      "county": "Tehama",
+      "regionId": "sierra-nevada"
+    },
+    {
+      "id": "{25B938AB-3047-4D7B-ADE3-FD752F156F7C}",
+      "name": "RANCH",
+      "year": 2018,
+      "acres": 410202.5,
+      "county": "Lake",
+      "regionId": "northern-california"
+    },
+    {
+      "id": "{871C357C-444E-437E-AD4D-EBDAF39C3AD6}",
+      "name": "SCU LIGHTNING COMPLEX",
+      "year": 2020,
+      "acres": 396824.5,
+      "county": "Santa Clara",
+      "regionId": "central-california"
+    },
+    {
+      "id": "{33CBB9DC-6983-4F47-B821-9C9A6CAC381D}",
+      "name": "CREEK",
+      "year": 2020,
+      "acres": 379842.4,
+      "county": "Fresno",
+      "regionId": "sierra-nevada"
+    },
+    {
+      "id": "{6701B25B-7005-4C57-8577-96E15AC213C4}",
+      "name": "NORTH COMPLEX",
+      "year": 2020,
+      "acres": 318797.3,
+      "county": "Plumas",
+      "regionId": "sierra-nevada"
+    },
+    {
+      "id": "2012-5113",
+      "name": "RUSH",
+      "year": 2012,
+      "acres": 315511.5,
+      "county": "Lassen",
+      "regionId": "sierra-nevada"
+    },
+    {
+      "id": "{AB8C9F13-A691-48C7-8BF6-3A4A5946F0EF}",
+      "name": "HENNESSEY",
+      "year": 2020,
+      "acres": 305351.9,
+      "county": "Napa",
+      "regionId": "northern-california"
+    },
+    {
+      "id": "2017-3293",
+      "name": "THOMAS",
+      "year": 2017,
+      "acres": 281790.9,
+      "county": "Ventura",
+      "regionId": "central-california"
+    },
+    {
+      "id": "2003-00000087",
+      "name": "CEDAR",
+      "year": 2003,
+      "acres": 270686,
+      "county": "San Diego",
+      "regionId": "southern-california"
+    },
+    {
+      "id": "2013-4817",
+      "name": "RIM",
+      "year": 2013,
+      "acres": 256175.5,
+      "county": "Tuolumne",
+      "regionId": "sierra-nevada"
+    }
+  ]
+}
