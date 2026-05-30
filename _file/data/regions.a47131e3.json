@@ -1,0 +1,48 @@
+[
+  {
+    "id": "intro",
+    "displayName": "California on Fire",
+    "shortName": "Intro",
+    "narrative": "California is known for its wildfires. This page will walk through the various fire regions of California--as defined by the California Wildfire & Forest Resilience Task Force--and allow you to explore its wildfire history throughout the decades.",
+    "keyMessage": "Scroll down to begin."
+  },
+  {
+    "id": "northern-california",
+    "displayName": "Northern California",
+    "shortName": "Northern California",
+    "sourceName": "Northern California",
+    "narrative": "The Task Force's Northern California region includes rugged North Coast, Klamath, and northern interior landscapes where large forest fires are present throughout the decades, but most notably as of recent years.",
+    "keyMessage": "Try using the timeline slider to see wildfires through the decades."
+  },
+  {
+    "id": "sierra-nevada",
+    "displayName": "Sierra Nevada",
+    "shortName": "Sierra Nevada",
+    "sourceName": "Sierra Nevada",
+    "narrative": "The Sierra Nevada region follows mountain forests, foothills, and high-elevation corridors throughout the eastern part of the state.",
+    "keyMessage": "Try hovering over specific wildfires to see more information about them."
+  },
+  {
+    "id": "central-california",
+    "displayName": "Central California",
+    "shortName": "Central California",
+    "sourceName": "Central California",
+    "narrative": "Central California brings together the Bay Area, Central Coast, interior valleys, and nearby ranges, connecting urban edges with grassland, woodland, chaparral, and coastal terrain.",
+    "keyMessage": ""
+  },
+  {
+    "id": "southern-california",
+    "displayName": "Southern California",
+    "shortName": "Southern California",
+    "sourceName": "Southern California",
+    "narrative": "Southern California covers both Los Angeles and San Diego, and is closely tied to chaparral, Santa Ana winds, desert margins, and repeated fire near large metropolitan edges.",
+    "keyMessage": "Try unchecking the fire outlines of previous decades for increased clarity."
+  },
+  {
+    "id": "statewide",
+    "displayName": "Statewide",
+    "shortName": "Statewide",
+    "narrative": "Now let's zoom back out and use the same timeline across the entire state. All four of the task force regions each have different patterns and history. Explore whatever you'd like!",
+    "keyMessage": "Pan and zoom across the state, or use the search bar to zoom in on a specific county."
+  }
+]
